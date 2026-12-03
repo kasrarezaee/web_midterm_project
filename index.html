@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>هوای شهر من</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page">
+    <h1>هوای شهر من</h1>
+
+    <!-- Search form: submitted by button or Enter, handled in script.js without reload -->
+    <form id="search-form" class="search" novalidate>
+      <input id="city-input" type="text" placeholder="نام شهر، مثلاً تبریز" aria-label="نام شهر" autocomplete="off">
+      <button id="search-btn" type="submit">جستجو</button>
+      <button id="unit-btn" type="button" class="secondary" title="تغییر یکای دما">°C</button>
+    </form>
+
+    <!-- Last five viewed cities -->
+    <div id="recent" class="recent" hidden></div>
+
+    <!-- Message area: errors, empty results, cache info (never alert) -->
+    <p id="message" class="message" role="status" hidden></p>
+
+    <!-- Choice list when several cities match -->
+    <section id="choices" class="choices" hidden>
+      <h2>کدام شهر؟</h2>
+      <ul id="choices-list"></ul>
+    </section>
+
+    <!-- Current weather card -->
+    <section id="current" class="current day" hidden></section>
+
+    <!-- Seven day forecast -->
+    <section id="forecast" class="forecast" hidden></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+
+</html>
